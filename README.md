@@ -12,13 +12,16 @@ Alla data, loggar och konfigurationsvärden är fiktiva. Ingen databashanterare 
 ## Körinstruktioner
 
 ### 1. Logganalys
-Kör scriptet från projektroten: 
+Kör skriptet från projektroten: 
 
 ```bash
 bash scripts/analyze-log.sh
+# Eller ange argument
+bash scripts/analyze-log.sh logs/demo.log
 ```
 
-Skriptet läser `logs/database.log` och sparar alla rader med loggnivå ERROR i `reports/errors.txt`. Rapporten skrivs över vid varje körning.
+Skriptet läser `logs/database.log` om inte en annan fil anges som argument.
+Alla rader med loggnivå "ERROR" sparas i `reports/errors.txt`. Rapporten skrivs över vid varje körning. Felmeddelande visas och skriptet avslutas med felkod 1 om filen inte hittas eller inte kan läsas.
 
 ### 2.  
 
