@@ -23,9 +23,15 @@ bash scripts/analyze-log.sh logs/demo.log
 Skriptet läser `logs/database.log` om inte en annan fil anges som argument.
 Alla rader med loggnivå "ERROR" sparas i `reports/errors.txt`. Rapporten skrivs över vid varje körning. Felmeddelande visas och skriptet avslutas med felkod 1 om filen inte hittas eller inte kan läsas.
 
-### 2.  
+### 2. Backup och konfiguration  
+Kör skriptet från projektroten:
 
-Komplettera denna del med instruktioner för dina egna skript och playbooks under kursen.
+```bash
+bash scripts/configure.sh
+```
+
+Skriptet sätter `backup_enabled=true` i `config/database.conf`.
+
 Kör kommandon från projektets rotkatalog om inget annat anges.
 
 Publicera aldrig autentiseringsuppgifter, känslig information eller verkliga personuppgifter.
