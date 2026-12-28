@@ -32,4 +32,8 @@ bash scripts/configure.sh
 bash scripts/configure.sh <konfigurationsfil> <true|false>
 ```
 Skriptet ändrar `backup_enabled` i `config/database.conf` till `true` om inga argument anges.
-Innan en ändring sparas en kopia i `backups/database-before.conf`. Om värdet redan är rätt ändras ingenting. Felmeddelande visas och skriptet avslutas med felkod 1 vid ogiltigt värde, om filen inte kan läsas eller ändras, eller om `backup_enabled` inte finns exakt en gång.
+Innan en ändring sparas en kopia i `backups/database-before.conf`. Om värdet redan är rätt ändras ingenting. Felmeddelande visas och skriptet avslutas med felkod 1 vid ogiltigt värde, om filen inte kan läsas eller ändras, eller om `backup_enabled` inte finns exakt en gång. 
+
+### Test
+Testerna nedan visar att skriptet inte ändrar i onödan och att det stoppar vid ogiltigt värde, saknad fil och saknad rad.
+![Testkörning av configure.sh](imagess/test_config.png)
