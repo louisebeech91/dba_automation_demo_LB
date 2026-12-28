@@ -28,10 +28,8 @@ Kör skriptet från projektroten:
 
 ```bash
 bash scripts/configure.sh
+# Eller ange argument:
+bash scripts/configure.sh <konfigurationsfil> <true|false>
 ```
-
-Skriptet sätter `backup_enabled=true` i `config/database.conf`.
-
-Kör kommandon från projektets rotkatalog om inget annat anges.
-
-Publicera aldrig autentiseringsuppgifter, känslig information eller verkliga personuppgifter.
+Skriptet ändrar `backup_enabled` i `config/database.conf` till `true` om inga argument anges.
+Innan en ändring sparas en kopia i `backups/database-before.conf`. Om värdet redan är rätt ändras ingenting. Felmeddelande visas och skriptet avslutas med felkod 1 vid ogiltigt värde, om filen inte kan läsas eller ändras, eller om `backup_enabled` inte finns exakt en gång.
