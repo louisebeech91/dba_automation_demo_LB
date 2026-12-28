@@ -36,4 +36,4 @@ Innan en ändring sparas en kopia i `backups/database-before.conf`. Om värdet r
 
 ### Test
 Testerna nedan visar att skriptet inte ändrar i onödan och att det stoppar vid ogiltigt värde, saknad fil och saknad rad.
-![Testkörning av configure.sh](imagess/test_config.png)
+![Testkörning av configure.sh](images/test_config.png)
